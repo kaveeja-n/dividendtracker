@@ -1,0 +1,2122 @@
+{
+  "source": "market-capitalization-2026-12-10.xlsx (CSE Listed Company Directory)",
+  "totalCount": 302,
+  "votingCount": 281,
+  "nonVotingCount": 21,
+  "companies": [
+    {
+      "symbol": "ABAN.N0000",
+      "name": "ABANS ELECTRICALS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Household Durables"
+    },
+    {
+      "symbol": "AFSL.N0000",
+      "name": "ABANS FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "AEL.N0000",
+      "name": "ACCESS ENGINEERING PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Construction & Engineering"
+    },
+    {
+      "symbol": "ACL.N0000",
+      "name": "ACL CABLES PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Electrical Equipment"
+    },
+    {
+      "symbol": "APLA.N0000",
+      "name": "ACL PLASTICS PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "ACME.N0000",
+      "name": "ACME PRINTING & PACKAGING PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "AGAL.N0000",
+      "name": "AGALAWATTE PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "AGPL.N0000",
+      "name": "AGARAPATANA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "AGST.N0000",
+      "name": "AGSTAR PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "AGST.X0000",
+      "name": "AGSTAR PLC",
+      "shareType": "Non-Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "AHUN.N0000",
+      "name": "AITKEN SPENCE HOTEL HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "SPEN.N0000",
+      "name": "AITKEN SPENCE PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "ALLI.N0000",
+      "name": "ALLIANCE FINANCE COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "AFS.N0000",
+      "name": "ALPHA FIRE SERVICES PLC",
+      "shareType": "Voting",
+      "sector": "Commercial & Professional Services",
+      "industry": "Commercial Services & Supplies"
+    },
+    {
+      "symbol": "ALUM.N0000",
+      "name": "ALUMEX PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Metals & Mining"
+    },
+    {
+      "symbol": "ABL.N0000",
+      "name": "AMANA BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "ATLL.N0000",
+      "name": "AMANA TAKAFUL LIFE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "ATL.N0000",
+      "name": "AMANA TAKAFUL PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "TAP.N0000",
+      "name": "AMBEON CAPITAL PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "GREG.N0000",
+      "name": "AMBEON HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "AMCL.N0000",
+      "name": "AMW CAPITAL LEASING AND FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "ALHP.N0000",
+      "name": "ANILANA HOTELS AND PROPERTIES PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "AINS.N0000",
+      "name": "ARPICO INSURANCE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "AAF.N0000",
+      "name": "ASIA ASSET FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "ACAP.N0000",
+      "name": "ASIA CAPITAL PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "ASIY.N0000",
+      "name": "ASIA SIYAKA COMMODITIES LIMITED",
+      "shareType": "Voting",
+      "sector": "Commercial & Professional Services",
+      "industry": "Commercial Services & Supplies"
+    },
+    {
+      "symbol": "AHPL.N0000",
+      "name": "ASIAN HOTELS AND PROPERTIES PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "ASIR.N0000",
+      "name": "ASIRI HOSPITAL HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "AMSL.N0000",
+      "name": "ASIRI SURGICAL HOSPITAL PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "BPPL.N0000",
+      "name": "B P P L HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Household Durables"
+    },
+    {
+      "symbol": "BFL.N0000",
+      "name": "BAIRAHA FARMS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "BALA.N0000",
+      "name": "BALANGODA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "BRR.N0000",
+      "name": "BANSEI ROYAL RESORTS HIKKADUWA PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "BERU.N0000",
+      "name": "BERUWALA RESORTS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "BLI.N0000",
+      "name": "BIMPUTH LANKA INVESTMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "BLUE.X0000",
+      "name": "BLUE DIAMONDS JEWELLERY WORLDWIDE PLC",
+      "shareType": "Non-Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "symbol": "BLUE.N0000",
+      "name": "BLUE DIAMONDS JEWELLERY WORLDWIDE PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "symbol": "BOGA.N0000",
+      "name": "BOGALA GRAPHITE LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Metals & Mining"
+    },
+    {
+      "symbol": "BOPL.N0000",
+      "name": "BOGAWANTALAWA TEA ESTATES PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "BRWN.N0000",
+      "name": "BROWN & COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "BIL.N0000",
+      "name": "BROWNS INVESTMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "BUKI.N0000",
+      "name": "BUKIT DARAH PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "CIC.N0000",
+      "name": "C I C HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "CIC.X0000",
+      "name": "C I C HOLDINGS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "COLO.N0000",
+      "name": "C M HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Retailing",
+      "industry": "Specialty Retail"
+    },
+    {
+      "symbol": "CTHR.N0000",
+      "name": "C T HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Staples Distribution & Retail",
+      "industry": "Food & Staples Retailing"
+    },
+    {
+      "symbol": "CTLD.N0000",
+      "name": "C T LAND DEVELOPMENT PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "CWM.N0000",
+      "name": "C. W. MACKIE PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Trading Companies & Distributors"
+    },
+    {
+      "symbol": "CSLK.N0000",
+      "name": "CABLE SOLUTIONS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Electrical Equipment"
+    },
+    {
+      "symbol": "CALH.N0000",
+      "name": "CAPITAL ALLIANCE HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Capital Markets"
+    },
+    {
+      "symbol": "CALT.N0000",
+      "name": "CAPITAL ALLIANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Capital Markets"
+    },
+    {
+      "symbol": "CARG.N0000",
+      "name": "CARGILLS (CEYLON) PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Staples Distribution & Retail",
+      "industry": "Food & Staples Retailing"
+    },
+    {
+      "symbol": "CBNK.N0000",
+      "name": "CARGILLS BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "CABO.N0000",
+      "name": "CARGO BOAT DEVELOPMENT COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "CARS.N0000",
+      "name": "CARSON CUMBERBATCH PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "CFIN.N0000",
+      "name": "CENTRAL FINANCE COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "CIND.N0000",
+      "name": "CENTRAL INDUSTRIES PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Building Products"
+    },
+    {
+      "symbol": "CINS.N0000",
+      "name": "CEYLINCO HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "CINS.X0000",
+      "name": "CEYLINCO HOLDINGS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "BREW.N0000",
+      "name": "CEYLON BEVERAGE HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Beverages"
+    },
+    {
+      "symbol": "CCS.N0000",
+      "name": "CEYLON COLD STORES PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "GRAN.N0000",
+      "name": "CEYLON GRAIN ELEVATORS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "GUAR.N0000",
+      "name": "CEYLON GUARDIAN INVESTMENT TRUST PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "CHL.N0000",
+      "name": "CEYLON HOSPITALS PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "CHL.X0000",
+      "name": "CEYLON HOSPITALS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "CHOT.N0000",
+      "name": "CEYLON HOTELS CORPORATION PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "CINV.N0000",
+      "name": "CEYLON INVESTMENT PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "KZOO.N0000",
+      "name": "CEYLON LAND & EQUITY PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "CTBL.N0000",
+      "name": "CEYLON TEA BROKERS PLC",
+      "shareType": "Voting",
+      "sector": "Commercial & Professional Services",
+      "industry": "Commercial Services & Supplies"
+    },
+    {
+      "symbol": "CTC.N0000",
+      "name": "CEYLON TOBACCO COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Tobacco"
+    },
+    {
+      "symbol": "CHMX.N0000",
+      "name": "CHEMANEX PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "LLUB.N0000",
+      "name": "CHEVRON LUBRICANTS LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "CWL.N0000",
+      "name": "CHRISSWORLD PLC",
+      "shareType": "Voting",
+      "sector": "Transportation",
+      "industry": "Logistics & Warehousing"
+    },
+    {
+      "symbol": "CDB.N0000",
+      "name": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "CDB.X0000",
+      "name": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC",
+      "shareType": "Non-Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "REEF.N0000",
+      "name": "CITRUS LEISURE PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "CHOU.N0000",
+      "name": "CITY HOUSING & REAL ESTATE CO. PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "COOP.N0000",
+      "name": "Co-operative Insurance Company PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "PHAR.N0000",
+      "name": "COLOMBO CITY HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "DOCK.N0000",
+      "name": "COLOMBO DOCKYARD PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Machinery"
+    },
+    {
+      "symbol": "CFI.N0000",
+      "name": "COLOMBO FORT INVESTMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "CIT.N0000",
+      "name": "COLOMBO INVESTMENT TRUST PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "CLND.N0000",
+      "name": "COLOMBO LAND AND DEVELOPMENT COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "COMB.N0000",
+      "name": "COMMERCIAL BANK OF CEYLON PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "COMB.X0000",
+      "name": "COMMERCIAL BANK OF CEYLON PLC",
+      "shareType": "Non-Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "COCR.N0000",
+      "name": "COMMERCIAL CREDIT AND FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "COMD.N0000",
+      "name": "COMMERCIAL DEVELOPMENT COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "SOY.N0000",
+      "name": "CONVENIENCE FOODS LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "DPL.N0000",
+      "name": "DANKOTUWA PORCELAIN PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Household Durables"
+    },
+    {
+      "symbol": "DFCC.N0000",
+      "name": "DFCC BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "DIAL.N0000",
+      "name": "DIALOG AXIATA PLC",
+      "shareType": "Voting",
+      "sector": "Telecommunication Services",
+      "industry": "Wireless Telecommunication Services"
+    },
+    {
+      "symbol": "CALF.N0000",
+      "name": "DIALOG FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "DIMO.N0000",
+      "name": "DIESEL & MOTOR ENGINEERING PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Trading Companies & Distributors"
+    },
+    {
+      "symbol": "PKME.N0000",
+      "name": "DIGITAL MOBILITY SOLUTIONS LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Software & Services",
+      "industry": "Software & Services"
+    },
+    {
+      "symbol": "CTEA.N0000",
+      "name": "DILMAH CEYLON TEA COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "DIPD.N0000",
+      "name": "DIPPED PRODUCTS PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "DIST.N0000",
+      "name": "DISTILLERIES COMPANY OF SRI LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Beverages"
+    },
+    {
+      "symbol": "STAF.N0000",
+      "name": "DOLPHIN HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "ECL.N0000",
+      "name": "E - CHANNELLING PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Technology"
+    },
+    {
+      "symbol": "EBCR.N0000",
+      "name": "E B CREASY & COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "EML.N0000",
+      "name": "E M L CONSULTANTS PLC",
+      "shareType": "Voting",
+      "sector": "Commercial & Professional Services",
+      "industry": "Professional Services"
+    },
+    {
+      "symbol": "EAST.N0000",
+      "name": "EAST WEST PROPERTIES PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "EMER.N0000",
+      "name": "EASTERN MERCHANTS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Trading Companies & Distributors"
+    },
+    {
+      "symbol": "EDEN.N0000",
+      "name": "EDEN HOTEL LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "ELPL.N0000",
+      "name": "ELPITIYA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "ETWO.N0000",
+      "name": "EQUITY TWO PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "PACK.N0000",
+      "name": "Ex-pack Corrugated Cartons PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "EXT.N0000",
+      "name": "EXTERMINATORS PLC",
+      "shareType": "Voting",
+      "sector": "Commercial & Professional Services",
+      "industry": "Commercial Services & Supplies"
+    },
+    {
+      "symbol": "FVH.N0000",
+      "name": "FALCON VALLEY HYDRO LIMITED",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "CFVF.N0000",
+      "name": "FIRST CAPITAL HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Capital Markets"
+    },
+    {
+      "symbol": "FCT.N0000",
+      "name": "First Capital Treasuries PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Capital Markets"
+    },
+    {
+      "symbol": "GHLL.N0000",
+      "name": "GALADARI HOTELS (LANKA) PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "WAPO.N0000",
+      "name": "GALLE FACE CAPITAL PARTNERS PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "GEST.N0000",
+      "name": "GESTETNER OF CEYLON PLC",
+      "shareType": "Voting",
+      "sector": "Retailing",
+      "industry": "Specialty Retail"
+    },
+    {
+      "symbol": "MEL.N0000",
+      "name": "GREENTECH ENERGY PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "HAPU.N0000",
+      "name": "HAPUGASTENNE PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "HARI.N0000",
+      "name": "HARISCHANDRA MILLS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "HNB.N0000",
+      "name": "HATTON NATIONAL BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "HNB.X0000",
+      "name": "HATTON NATIONAL BANK PLC",
+      "shareType": "Non-Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "HPL.N0000",
+      "name": "HATTON PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "HAYC.N0000",
+      "name": "HAYCARB PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "MGT.N0000",
+      "name": "HAYLEYS FABRIC PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "symbol": "HEXP.N0000",
+      "name": "HAYLEYS FIBRE PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "CONN.N0000",
+      "name": "HAYLEYS LEISURE PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "HAYL.N0000",
+      "name": "HAYLEYS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "HELA.N0000",
+      "name": "HELA APPAREL HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "symbol": "HHL.N0000",
+      "name": "HEMAS HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "CITH.N0000",
+      "name": "HIKKADUWA BEACH RESORT PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "HNBF.N0000",
+      "name": "HNB FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "HNBF.X0000",
+      "name": "HNB FINANCE PLC",
+      "shareType": "Non-Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "HASU.N0000",
+      "name": "HNB LIFE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "HOPL.N0000",
+      "name": "HORANA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "HSIG.N0000",
+      "name": "HOTEL SIGIRIYA PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "HDFC.N0000",
+      "name": "HOUSING DEVELOPMENT FINANCE CORPORATION BANK OF SL",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "HBS.N0000",
+      "name": "hSenid Business Solutions PLC",
+      "shareType": "Voting",
+      "sector": "Software & Services",
+      "industry": "Software & Services"
+    },
+    {
+      "symbol": "HUNA.N0000",
+      "name": "HUNAS HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "HUNT.N0000",
+      "name": "HUNTER & COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Trading Companies & Distributors"
+    },
+    {
+      "symbol": "HVA.N0000",
+      "name": "HVA FOODS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "ASPH.N0000",
+      "name": "INDUSTRIAL ASPHALTS (CEYLON) PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Construction Materials"
+    },
+    {
+      "symbol": "INME.N0000",
+      "name": "INSUREME INSURANCE BROKERS PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "BFN.N0000",
+      "name": "JANASHAKTHI FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "JINS.N0000",
+      "name": "JANASHAKTHI INSURANCE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "JXG.N0000",
+      "name": "JANASHAKTHI PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "JAT.N0000",
+      "name": "JAT HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Household Durables"
+    },
+    {
+      "symbol": "JETS.N0000",
+      "name": "JETWING SYMPHONY PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "JFP.N0000",
+      "name": "JF PACKAGING PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "JKH.N0000",
+      "name": "JOHN KEELLS HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "KHL.N0000",
+      "name": "JOHN KEELLS HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "JKL.N0000",
+      "name": "JOHN KEELLS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "KAHA.N0000",
+      "name": "KAHAWATTE PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "KPHL.N0000",
+      "name": "KAPRUKA HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Retailing",
+      "industry": "Internet & Direct Marketing Retail"
+    },
+    {
+      "symbol": "KFP.N0000",
+      "name": "KEELLS FOOD PRODUCTS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "KGAL.N0000",
+      "name": "KEGALLE PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "KCAB.N0000",
+      "name": "KELANI CABLES PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Electrical Equipment"
+    },
+    {
+      "symbol": "TYRE.N0000",
+      "name": "KELANI TYRES PLC",
+      "shareType": "Voting",
+      "sector": "Automobiles & Components",
+      "industry": "Auto Components"
+    },
+    {
+      "symbol": "KVAL.N0000",
+      "name": "KELANI VALLEY PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "KDL.N0000",
+      "name": "KELSEY DEVELOPMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "CPRT.N0000",
+      "name": "KERNER HAUS GLOBAL SOLUTIONS PLC",
+      "shareType": "Voting",
+      "sector": "Commercial & Professional Services",
+      "industry": "Commercial Services & Supplies"
+    },
+    {
+      "symbol": "KOTA.N0000",
+      "name": "KOTAGALA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "LAMB.N0000",
+      "name": "KOTMALE HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "LOLC.N0000",
+      "name": "L O L C HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "LVEF.N0000",
+      "name": "L V L ENERGY FUND PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "LPRT.N0000",
+      "name": "LAKE HOUSE PRINTERS & PUBLISHERS PLC",
+      "shareType": "Voting",
+      "sector": "Media & Entertainment",
+      "industry": "Media"
+    },
+    {
+      "symbol": "LALU.N0000",
+      "name": "LANKA ALUMINIUM INDUSTRIES PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Metals & Mining"
+    },
+    {
+      "symbol": "ASHO.N0000",
+      "name": "LANKA ASHOK LEYLAND PLC",
+      "shareType": "Voting",
+      "sector": "Automobiles & Components",
+      "industry": "Automobiles"
+    },
+    {
+      "symbol": "CERA.N0000",
+      "name": "LANKA CERAMIC PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Building Products"
+    },
+    {
+      "symbol": "LCBF.N0000",
+      "name": "LANKA CREDIT AND BUSINESS FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "LIOC.N0000",
+      "name": "LANKA IOC PLC",
+      "shareType": "Voting",
+      "sector": "Energy",
+      "industry": "Oil, Gas & Consumable Fuels"
+    },
+    {
+      "symbol": "LMF.N0000",
+      "name": "LANKA MILK FOODS (CWE) PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "ASCO.N0000",
+      "name": "LANKA REALTY INVESTMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "TILE.N0000",
+      "name": "LANKA TILES PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Building Products"
+    },
+    {
+      "symbol": "LVEN.N0000",
+      "name": "LANKA VENTURES PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "LWL.N0000",
+      "name": "LANKA WALLTILE PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Building Products"
+    },
+    {
+      "symbol": "LCEY.N0000",
+      "name": "LANKEM CEYLON PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "LDEV.N0000",
+      "name": "LANKEM DEVELOPMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "LGL.N0000",
+      "name": "LAUGFS GAS PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Gas Utilities"
+    },
+    {
+      "symbol": "LGL.X0000",
+      "name": "LAUGFS GAS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Utilities",
+      "industry": "Gas Utilities"
+    },
+    {
+      "symbol": "LPL.N0000",
+      "name": "LAUGFS POWER PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "LPL.X0000",
+      "name": "LAUGFS POWER PLC",
+      "shareType": "Non-Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "LITE.N0000",
+      "name": "LAXAPANA PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Electrical Equipment"
+    },
+    {
+      "symbol": "LFIN.N0000",
+      "name": "LB FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SHAW.N0000",
+      "name": "LEE HEDGES PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "LION.N0000",
+      "name": "LION BREWERY (CEYLON) PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Beverages"
+    },
+    {
+      "symbol": "LOFC.N0000",
+      "name": "LOLC FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "LGIL.N0000",
+      "name": "LOLC GENERAL INSURANCE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "HPFL.N0000",
+      "name": "LOTUS HYDRO POWER PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "LUMX.N0000",
+      "name": "LUMINEX PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Electrical Equipment"
+    },
+    {
+      "symbol": "MADU.N0000",
+      "name": "MADULSIMA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "MFPE.N0000",
+      "name": "MAHARAJA FOODS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "MCPL.N0000",
+      "name": "MAHAWELI COCONUT PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "MRH.N0000",
+      "name": "MAHAWELI REACH HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "MAL.N0000",
+      "name": "MALWATTE VALLEY PLANTATION PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "MAL.X0000",
+      "name": "MALWATTE VALLEY PLANTATION PLC",
+      "shareType": "Non-Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "MARA.N0000",
+      "name": "MARAWILA RESORTS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "MASK.N0000",
+      "name": "MASKELIYA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "MELS.N0000",
+      "name": "MELSTACORP PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Beverages"
+    },
+    {
+      "symbol": "MERC.N0000",
+      "name": "MERCANTILE INVESTMENTS AND FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "MSL.N0000",
+      "name": "MERCANTILE SHIPPING COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Transportation",
+      "industry": "Marine"
+    },
+    {
+      "symbol": "MBSL.N0000",
+      "name": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "MHDL.N0000",
+      "name": "MILLENNIUM HOUSING DEVELOPERS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "MULL.N0000",
+      "name": "MULLER & PHIPPS (CEYLON) PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Trading Companies & Distributors"
+    },
+    {
+      "symbol": "MDL.N0000",
+      "name": "MYLAND DEVELOPMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "NAMU.N0000",
+      "name": "NAMUNUKULA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "CSF.N0000",
+      "name": "NATION LANKA FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "NDB.N0000",
+      "name": "NATIONAL DEVELOPMENT BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "NTB.N0000",
+      "name": "NATIONS TRUST BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "NTB.X0000",
+      "name": "NATIONS TRUST BANK PLC",
+      "shareType": "Non-Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "NHL.N0000",
+      "name": "NAWALOKA HOSPITALS PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "ODEL.N0000",
+      "name": "ODEL PLC",
+      "shareType": "Voting",
+      "sector": "Retailing",
+      "industry": "Specialty Retail"
+    },
+    {
+      "symbol": "OFEQ.N0000",
+      "name": "OFFICE EQUIPMENT PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Trading Companies & Distributors"
+    },
+    {
+      "symbol": "ONAL.N0000",
+      "name": "ON'ALLY HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "OSEA.N0000",
+      "name": "OVERSEAS REALTY (CEYLON) PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "PALM.N0000",
+      "name": "PALM GARDEN HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "PABC.N0000",
+      "name": "PAN ASIA BANKING CORPORATION PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "PAP.N0000",
+      "name": "PANASIAN POWER PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "PARA.N0000",
+      "name": "PARAGON CEYLON PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "PEG.N0000",
+      "name": "PEGASUS HOTELS OF CEYLON PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "PINS.N0000",
+      "name": "PEOPLE'S INSURANCE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "PLC.N0000",
+      "name": "PEOPLE'S LEASING & FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "GLAS.N0000",
+      "name": "PGP GLASS CEYLON PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "PMB.N0000",
+      "name": "PMF FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "PLR.N0000",
+      "name": "PRIME LANDS RESIDENCIES PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "CARE.N0000",
+      "name": "PRINTCARE PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Containers & Packaging"
+    },
+    {
+      "symbol": "RIL.N0000",
+      "name": "R I L PROPERTY PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "RGEM.N0000",
+      "name": "RADIANT GEMS INTERNATIONAL PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "symbol": "RWSL.N0000",
+      "name": "RAIGAM WAYAMBA SALTERNS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "RFL.N0000",
+      "name": "RAMBODA FALLS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "RAL.N0000",
+      "name": "RENUKA AGRI FOODS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "RENU.N0000",
+      "name": "RENUKA CITY HOTELS PLC.",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "COCO.N0000",
+      "name": "RENUKA FOODS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "COCO.X0000",
+      "name": "RENUKA FOODS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "RHL.N0000",
+      "name": "RENUKA HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "RHL.X0000",
+      "name": "RENUKA HOLDINGS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "RCH.N0000",
+      "name": "RENUKA HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "HPWR.N0000",
+      "name": "RESUS ENERGY PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "RICH.N0000",
+      "name": "RICHARD PIERIS AND COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "REXP.N0000",
+      "name": "RICHARD PIERIS EXPORTS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "RCL.N0000",
+      "name": "ROYAL CERAMICS LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Building Products"
+    },
+    {
+      "symbol": "RPBH.N0000",
+      "name": "ROYAL PALMS BEACH HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "SAMP.N0000",
+      "name": "SAMPATH BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "SIL.N0000",
+      "name": "SAMSON INTERNATIONAL PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Household Durables"
+    },
+    {
+      "symbol": "SDB.N0000",
+      "name": "SANASA DEVELOPMENT BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "SDF.N0000",
+      "name": "SARVODAYA DEVELOPMENT FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SMOT.N0000",
+      "name": "SATHOSA MOTORS PLC",
+      "shareType": "Voting",
+      "sector": "Automobiles & Components",
+      "industry": "Distributors"
+    },
+    {
+      "symbol": "SFCL.N0000",
+      "name": "SENKADAGALA FINANCE COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SHOT.N0000",
+      "name": "SERENDIB HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "SHOT.X0000",
+      "name": "SERENDIB HOTELS PLC",
+      "shareType": "Non-Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "SLND.N0000",
+      "name": "SERENDIB LAND PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "SEYB.N0000",
+      "name": "SEYLAN BANK PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "SEYB.X0000",
+      "name": "SEYLAN BANK PLC",
+      "shareType": "Non-Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "CSD.N0000",
+      "name": "SEYLAN DEVELOPMENTS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    },
+    {
+      "symbol": "SIRA.N0000",
+      "name": "SIERRA CABLES PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Electrical Equipment"
+    },
+    {
+      "symbol": "SIGV.N0000",
+      "name": "SIGIRIYA VILLAGE HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "SINS.N0000",
+      "name": "SINGER (SRI LANKA) PLC",
+      "shareType": "Voting",
+      "sector": "Retailing",
+      "industry": "Specialty Retail"
+    },
+    {
+      "symbol": "SFIN.N0000",
+      "name": "SINGER FINANCE LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SINH.N0000",
+      "name": "SINGHE HOSPITALS PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "SEMB.N0000",
+      "name": "SMB FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SEMB.X0000",
+      "name": "SMB FINANCE PLC",
+      "shareType": "Non-Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SCAP.N0000",
+      "name": "SOFTLOGIC CAPITAL PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "CRL.N0000",
+      "name": "SOFTLOGIC FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "SHL.N0000",
+      "name": "SOFTLOGIC HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "AAIC.N0000",
+      "name": "SOFTLOGIC LIFE INSURANCE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "SLTL.N0000",
+      "name": "SRI LANKA TELECOM PLC",
+      "shareType": "Voting",
+      "sector": "Telecommunication Services",
+      "industry": "Diversified Telecommunication Services"
+    },
+    {
+      "symbol": "SING.N0000",
+      "name": "STANDARD CAPITAL PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Diversified Financial Services"
+    },
+    {
+      "symbol": "SUN.N0000",
+      "name": "SUNSHINE HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "SWAD.N0000",
+      "name": "SWADESHI INDUSTRIAL WORKS PLC",
+      "shareType": "Voting",
+      "sector": "Household & Personal Products",
+      "industry": "Personal Care Products"
+    },
+    {
+      "symbol": "PARQ.N0000",
+      "name": "SWISSTEK (CEYLON) PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Building Products"
+    },
+    {
+      "symbol": "TAJ.N0000",
+      "name": "TAL LANKA HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "TPL.N0000",
+      "name": "TALAWAKELLE TEA ESTATES PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "TANG.N0000",
+      "name": "TANGERINE BEACH HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "TSML.N0000",
+      "name": "TEA SMALLHOLDER FACTORIES PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "TJL.N0000",
+      "name": "TEEJAY LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Durables & Apparel",
+      "industry": "Textiles, Apparel & Luxury Goods"
+    },
+    {
+      "symbol": "TESS.N0000",
+      "name": "TESS AGRO PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "TESS.X0000",
+      "name": "TESS AGRO PLC",
+      "shareType": "Non-Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "LHL.N0000",
+      "name": "THE LIGHTHOUSE HOTEL PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "AUTO.N0000",
+      "name": "THE AUTODROME PLC",
+      "shareType": "Voting",
+      "sector": "Automobiles & Components",
+      "industry": "Distributors"
+    },
+    {
+      "symbol": "CFLB.N0000",
+      "name": "THE COLOMBO FORT LAND AND BUILDING PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "RHTL.N0000",
+      "name": "THE FORTRESS RESORTS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "KHC.N0000",
+      "name": "THE KANDY HOTELS COMPANY (1938) PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "SERV.N0000",
+      "name": "THE KINGSBURY PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "LHCL.N0000",
+      "name": "THE LANKA HOSPITALS CORPORATION PLC",
+      "shareType": "Voting",
+      "sector": "Health Care Equipment & Services",
+      "industry": "Health Care Providers & Services"
+    },
+    {
+      "symbol": "NEH.N0000",
+      "name": "THE NUWARA ELIYA HOTELS COMPANY PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "TAFL.N0000",
+      "name": "THREE ACRE FARMS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "TKYO.N0000",
+      "name": "TOKYO CEMENT COMPANY (LANKA) PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Construction Materials"
+    },
+    {
+      "symbol": "TKYO.X0000",
+      "name": "TOKYO CEMENT COMPANY (LANKA) PLC",
+      "shareType": "Non-Voting",
+      "sector": "Materials",
+      "industry": "Construction Materials"
+    },
+    {
+      "symbol": "TRAN.N0000",
+      "name": "TRANS ASIA HOTELS PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "UBF.N0000",
+      "name": "UB FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "UDPL.N0000",
+      "name": "UDAPUSSELLAWA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "UAL.N0000",
+      "name": "UNION ASSURANCE PLC",
+      "shareType": "Voting",
+      "sector": "Insurance",
+      "industry": "Insurance"
+    },
+    {
+      "symbol": "UBC.N0000",
+      "name": "UNION BANK OF COLOMBO PLC",
+      "shareType": "Voting",
+      "sector": "Banks",
+      "industry": "Banks"
+    },
+    {
+      "symbol": "UCAR.N0000",
+      "name": "UNION CHEMICALS LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Materials",
+      "industry": "Chemicals"
+    },
+    {
+      "symbol": "UML.N0000",
+      "name": "UNITED MOTORS LANKA PLC",
+      "shareType": "Voting",
+      "sector": "Automobiles & Components",
+      "industry": "Distributors"
+    },
+    {
+      "symbol": "VFIN.N0000",
+      "name": "VALLIBEL FINANCE PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Consumer Finance"
+    },
+    {
+      "symbol": "VONE.N0000",
+      "name": "VALLIBEL ONE PLC",
+      "shareType": "Voting",
+      "sector": "Capital Goods",
+      "industry": "Industrial Conglomerates"
+    },
+    {
+      "symbol": "VPEL.N0000",
+      "name": "VALLIBEL POWER ERATHNA PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "VLL.N0000",
+      "name": "VIDULLANKA PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "VLL.X0000",
+      "name": "VIDULLANKA PLC",
+      "shareType": "Non-Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "CITW.N0000",
+      "name": "WASKADUWA BEACH RESORT PLC",
+      "shareType": "Voting",
+      "sector": "Consumer Services",
+      "industry": "Hotels, Restaurants & Leisure"
+    },
+    {
+      "symbol": "WATA.N0000",
+      "name": "WATAWALA PLANTATIONS PLC",
+      "shareType": "Voting",
+      "sector": "Food, Beverage & Tobacco",
+      "industry": "Food Products"
+    },
+    {
+      "symbol": "WLTH.N0000",
+      "name": "WEALTHTRUST SECURITIES PLC",
+      "shareType": "Voting",
+      "sector": "Financial Services",
+      "industry": "Capital Markets"
+    },
+    {
+      "symbol": "WIND.N0000",
+      "name": "WINDFORCE PLC",
+      "shareType": "Voting",
+      "sector": "Utilities",
+      "industry": "Independent Power & Renewable Electricity"
+    },
+    {
+      "symbol": "YORK.N0000",
+      "name": "YORK ARCADE HOLDINGS PLC",
+      "shareType": "Voting",
+      "sector": "Real Estate",
+      "industry": "Real Estate Management & Development"
+    }
+  ]
+}

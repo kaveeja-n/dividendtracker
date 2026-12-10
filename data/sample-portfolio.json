@@ -1,0 +1,260 @@
+{
+  "version": "2.0",
+  "exportedAt": "2026-12-10T12:37:00+05:30",
+  "settings": {
+    "theme": "dark",
+    "targetYield": 8.5,
+    "reinvestRatio": 0.7,
+    "defaultWhtRate": 15
+  },
+  "holdings": [
+    {
+      "symbol": "COMB.N0000",
+      "shares": 1200,
+      "avgCost": 102.0,
+      "targetYield": 9.0,
+      "histYieldMin": 4.5,
+      "histYieldMax": 11.2,
+      "safetyScore": 88,
+      "streakYears": 14,
+      "valuationScore": 82
+    },
+    {
+      "symbol": "SAMP.N0000",
+      "shares": 1500,
+      "avgCost": 76.5,
+      "targetYield": 8.5,
+      "histYieldMin": 4.0,
+      "histYieldMax": 10.5,
+      "safetyScore": 85,
+      "streakYears": 12,
+      "valuationScore": 79
+    },
+    {
+      "symbol": "HNB.N0000",
+      "shares": 900,
+      "avgCost": 185.0,
+      "targetYield": 8.0,
+      "histYieldMin": 3.8,
+      "histYieldMax": 9.8,
+      "safetyScore": 86,
+      "streakYears": 11,
+      "valuationScore": 76
+    },
+    {
+      "symbol": "LLUB.N0000",
+      "shares": 1100,
+      "avgCost": 118.0,
+      "targetYield": 10.0,
+      "histYieldMin": 6.0,
+      "histYieldMax": 13.4,
+      "safetyScore": 81,
+      "streakYears": 10,
+      "valuationScore": 74
+    },
+    {
+      "symbol": "CTC.N0000",
+      "shares": 250,
+      "avgCost": 1120.0,
+      "targetYield": 9.5,
+      "histYieldMin": 5.5,
+      "histYieldMax": 12.8,
+      "safetyScore": 90,
+      "streakYears": 16,
+      "valuationScore": 84
+    },
+    {
+      "symbol": "DIAL.N0000",
+      "shares": 6000,
+      "avgCost": 11.2,
+      "targetYield": 7.5,
+      "histYieldMin": 3.5,
+      "histYieldMax": 9.2,
+      "safetyScore": 74,
+      "streakYears": 7,
+      "valuationScore": 70
+    }
+  ],
+  "dividends": [
+    {
+      "id": "div-2025-1",
+      "symbol": "COMB.N0000",
+      "exDate": "2025-03-18",
+      "payDate": "2025-04-04",
+      "type": "Final",
+      "dps": 5.5,
+      "shares": 1200,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "FY24 Final Dividend"
+    },
+    {
+      "id": "div-2025-2",
+      "symbol": "SAMP.N0000",
+      "exDate": "2025-03-25",
+      "payDate": "2025-04-11",
+      "type": "Final",
+      "dps": 4.2,
+      "shares": 1500,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "FY24 Final Dividend"
+    },
+    {
+      "id": "div-2025-3",
+      "symbol": "HNB.N0000",
+      "exDate": "2025-04-02",
+      "payDate": "2025-04-21",
+      "type": "Final",
+      "dps": 6.0,
+      "shares": 900,
+      "whtRate": 15,
+      "reinvested": false,
+      "notes": "FY24 Final Cash"
+    },
+    {
+      "id": "div-2025-4",
+      "symbol": "LLUB.N0000",
+      "exDate": "2025-05-12",
+      "payDate": "2025-05-29",
+      "type": "Interim",
+      "dps": 7.0,
+      "shares": 1100,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "1st Interim"
+    },
+    {
+      "id": "div-2025-5",
+      "symbol": "CTC.N0000",
+      "exDate": "2025-06-16",
+      "payDate": "2025-07-03",
+      "type": "Interim",
+      "dps": 28.0,
+      "shares": 250,
+      "whtRate": 15,
+      "reinvested": false,
+      "notes": "Q1 Interim"
+    },
+    {
+      "id": "div-2025-6",
+      "symbol": "DIAL.N0000",
+      "exDate": "2025-07-08",
+      "payDate": "2025-07-25",
+      "type": "Cash",
+      "dps": 0.85,
+      "shares": 6000,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "Annual Cash"
+    },
+    {
+      "id": "div-2026-1",
+      "symbol": "COMB.N0000",
+      "exDate": "2026-03-19",
+      "payDate": "2026-04-06",
+      "type": "Final",
+      "dps": 6.8,
+      "shares": 1200,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "FY25 Final Dividend"
+    },
+    {
+      "id": "div-2026-2",
+      "symbol": "SAMP.N0000",
+      "exDate": "2026-03-26",
+      "payDate": "2026-04-14",
+      "type": "Final",
+      "dps": 5.1,
+      "shares": 1500,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "FY25 Final Dividend"
+    },
+    {
+      "id": "div-2026-3",
+      "symbol": "HNB.N0000",
+      "exDate": "2026-04-07",
+      "payDate": "2026-04-24",
+      "type": "Final",
+      "dps": 7.2,
+      "shares": 900,
+      "whtRate": 15,
+      "reinvested": false,
+      "notes": "FY25 Final Cash"
+    },
+    {
+      "id": "div-2026-4",
+      "symbol": "LLUB.N0000",
+      "exDate": "2026-05-14",
+      "payDate": "2026-06-01",
+      "type": "Interim",
+      "dps": 8.25,
+      "shares": 1100,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "1st Interim"
+    },
+    {
+      "id": "div-2026-5",
+      "symbol": "CTC.N0000",
+      "exDate": "2026-06-18",
+      "payDate": "2026-07-06",
+      "type": "Interim",
+      "dps": 32.5,
+      "shares": 250,
+      "whtRate": 15,
+      "reinvested": false,
+      "notes": "Q1 Interim"
+    },
+    {
+      "id": "div-2026-6",
+      "symbol": "DIAL.N0000",
+      "exDate": "2026-07-10",
+      "payDate": "2026-07-28",
+      "type": "Cash",
+      "dps": 1.05,
+      "shares": 6000,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "Annual Cash"
+    },
+    {
+      "id": "div-2027-1",
+      "symbol": "COMB.N0000",
+      "exDate": "2027-03-18",
+      "payDate": "2027-04-05",
+      "type": "Final",
+      "dps": 7.6,
+      "shares": 1200,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "Projected / Announced 2027"
+    },
+    {
+      "id": "div-2027-2",
+      "symbol": "SAMP.N0000",
+      "exDate": "2027-03-25",
+      "payDate": "2027-04-12",
+      "type": "Final",
+      "dps": 5.8,
+      "shares": 1500,
+      "whtRate": 15,
+      "reinvested": true,
+      "notes": "Projected / Announced 2027"
+    },
+    {
+      "id": "div-2027-3",
+      "symbol": "CTC.N0000",
+      "exDate": "2027-06-17",
+      "payDate": "2027-07-05",
+      "type": "Interim",
+      "dps": 36.0,
+      "shares": 250,
+      "whtRate": 15,
+      "reinvested": false,
+      "notes": "Projected / Announced 2027"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE Dividend Studio — Local Portfolio & Dividend Tracker</title>
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="topbar anim-enter">
+      <div class="brand-block">
+        <img src="./icons/app-icon.svg" alt="CSE Dividend Studio Icon" class="brand-logo" />
+        <div>
+          <h1 class="brand-title">CSE Dividend Studio</h1>
+          <p class="brand-subtitle">Colombo Stock Exchange Dividend Tracker · Voting (.N0000) &amp; Non-Voting (.X0000)</p>
+        </div>
+        <span class="storage-pill">● LocalStorage Active</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" id="importBtn" class="btn btn-sm">Import JSON / CSV</button>
+        <input type="file" id="importFileInput" accept=".json,.csv" style="display:none;" />
+        <button type="button" id="exportJsonBtn" class="btn btn-primary btn-sm">Export JSON</button>
+        <button type="button" id="exportCsvBtn" class="btn btn-success btn-sm">Export CSV</button>
+        <button type="button" id="resetSampleBtn" class="btn btn-sm">Load Sample</button>
+        <button type="button" id="themeToggleBtn" class="btn btn-sm" title="Toggle Light/Dark Mode">
+          <span id="themeBtnIcon">☀️</span> Theme
+        </button>
+      </div>
+    </header>
+
+    <!-- Navigation & Dynamic Year Selector -->
+    <div class="subbar anim-enter">
+      <nav class="nav-tabs" role="tablist">
+        <button type="button" class="nav-tab active" data-tab="dashboard">Dashboard &amp; Yields</button>
+        <button type="button" class="nav-tab" data-tab="structure-flow">Structure &amp; Flow</button>
+        <button type="button" class="nav-tab" data-tab="comparison">Comparison Lab</button>
+        <button type="button" class="nav-tab" data-tab="portfolio">Portfolio &amp; Ledger</button>
+        <button type="button" class="nav-tab" data-tab="directory">CSE Directory (302)</button>
+      </nav>
+
+      <div class="year-selector-box">
+        <span class="year-label">Year:</span>
+        <div id="yearPillsContainer" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+      </div>
+    </div>
+
+    <!-- TAB 1: DASHBOARD & YIELDS -->
+    <section id="tab-dashboard" class="tab-panel active">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-title">Net Dividend Income</div>
+          <div id="kpiNetIncome" class="kpi-value" style="color:var(--accent-emerald);">LKR 0.00</div>
+          <div id="kpiGrossIncome" class="kpi-meta">Gross: LKR 0.00 · WHT: LKR 0.00</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-title">Portfolio Yield on Cost</div>
+          <div id="kpiPortfolioYoc" class="kpi-value" style="color:var(--accent-blue);">0.00%</div>
+          <div class="kpi-meta">Net payouts ÷ total cost basis</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-title">Top Income Counter</div>
+          <div id="kpiTopCounter" class="kpi-value" style="color:var(--accent-indigo);">—</div>
+          <div id="kpiTopCounterSub" class="kpi-meta">No payouts logged</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-title">Highest / Lowest Yield</div>
+          <div id="kpiYieldExtremes" class="kpi-value" style="font-size:1.12rem;color:var(--accent-amber);">—</div>
+          <div class="kpi-meta">Top vs. lowest yielding holding</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Monthly Net Dividend Timeline</h2>
+              <p class="card-subtitle">Cash flow distribution across months for the selected year</p>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="monthlyBarChart"></canvas></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Dividend Yield Ranking (Highest vs. Lowest)</h2>
+              <p class="card-subtitle">Compare yield on cost across holdings, top 5, or lowest 5</p>
+            </div>
+            <div class="toggle-group">
+              <button type="button" class="toggle-btn active" data-yield-mode="ALL">All</button>
+              <button type="button" class="toggle-btn" data-yield-mode="TOP5">Highest</button>
+              <button type="button" class="toggle-btn" data-yield-mode="LOWEST">Lowest</button>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="yieldRankChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Income Classification Breakdown</h2>
+              <p class="card-subtitle">Switch between By Company and By Sector</p>
+            </div>
+            <div class="toggle-group">
+              <button type="button" class="toggle-btn active" data-breakdown="company">By Company</button>
+              <button type="button" class="toggle-btn" data-breakdown="sector">By Sector</button>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="breakdownDoughnutChart"></canvas></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Classification Summary Table</h2>
+              <p class="card-subtitle">Gross, Net, Income Share %, and YoC %</p>
+            </div>
+            <div class="toggle-group">
+              <button type="button" class="toggle-btn active" data-breakdown="company">By Company</button>
+              <button type="button" class="toggle-btn" data-breakdown="sector">By Sector</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name / Ticker</th>
+                  <th>Gross</th>
+                  <th>Net</th>
+                  <th>Share</th>
+                  <th>YoC</th>
+                </tr>
+              </thead>
+              <tbody id="breakdownTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: STRUCTURE & FLOW -->
+    <section id="tab-structure-flow" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Dividend Flow Sankey Diagram</h2>
+              <p class="card-subtitle">Gross Dividends → Withholding Tax → Net Income → Reinvested vs. Spent</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <input type="range" id="dripSlider" min="0" max="100" value="70" />
+              <span id="dripRatioLabel" style="font-size:0.76rem;color:var(--accent-emerald);font-weight:700;">70% Reinvested / 30% Spent</span>
+            </div>
+          </div>
+          <div id="sankeyChart" class="svg-chart-wrap"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Sunburst Hierarchy (Sector → Industry → Holding)</h2>
+              <p class="card-subtitle">Sized by net dividend income · Click any sector ring to focus/reset</p>
+            </div>
+          </div>
+          <div id="sunburstChart" class="svg-chart-wrap"></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Dividend Yield vs. Growth Bubble Matrix</h2>
+              <p class="card-subtitle">X = Yield %, Y = Growth %, Bubble Size = Income, Color = Safety Score</p>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="bubbleMatrixChart"></canvas></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Lorenz Curve &amp; Gini Coefficient</h2>
+              <p class="card-subtitle">Income concentration across dividend-paying holdings (0 = equal, 1 = single stock)</p>
+            </div>
+          </div>
+          <div id="lorenzChart" class="svg-chart-wrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: COMPARISON LAB -->
+    <section id="tab-comparison" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Annual Income Rank Bump Chart</h2>
+              <p class="card-subtitle">How holdings shift in dividend income rank across years</p>
+            </div>
+          </div>
+          <div id="bumpChart" class="svg-chart-wrap"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Multi-Factor Radar Comparison</h2>
+              <p class="card-subtitle">Compare across Yield, Growth, Safety, Streak, and Valuation</p>
+            </div>
+            <select id="radarStockSelect" class="select" style="width:auto;"></select>
+          </div>
+          <div class="chart-box"><canvas id="radarComparisonChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Yield Bullet Charts</h2>
+            <p class="card-subtitle">Green bar = current yield, shaded band = historical range, amber line = target yield</p>
+          </div>
+        </div>
+        <div id="bulletChartContainer" class="bullet-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Small Multiples — Holding Dividend History Grid</h2>
+            <p class="card-subtitle">Mini annual net dividend bar chart for every portfolio holding</p>
+          </div>
+        </div>
+        <div id="smallMultiplesGrid" class="small-multiples-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PORTFOLIO & DIVIDEND LEDGER -->
+    <section id="tab-portfolio" class="tab-panel">
+      <div class="card" style="margin-bottom:20px;">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Add or Update Portfolio Holding</h2>
+            <p class="card-subtitle">Select any CSE company (Voting or Non-Voting) to add or edit shares and average cost</p>
+          </div>
+        </div>
+        <form id="holdingForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="holdSymbol">CSE Company &amp; Symbol</label>
+            <select id="holdSymbol" class="select" required></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="holdShares">Shares Held</label>
+            <input type="number" id="holdShares" class="input" min="1" step="1" value="500" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="holdCost">Avg Cost (LKR)</label>
+            <input type="number" id="holdCost" class="input" min="0.01" step="0.01" value="100.00" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="holdTargetYield">Target Yield (%)</label>
+            <input type="number" id="holdTargetYield" class="input" min="0" max="50" step="0.1" value="8.5" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="holdSafety">Safety Score (0–100)</label>
+            <input type="number" id="holdSafety" class="input" min="0" max="100" step="1" value="82" />
+          </div>
+          <div class="form-group" style="justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary">Save Holding</button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Counter</th>
+                <th>Sector</th>
+                <th>Shares</th>
+                <th>Avg Cost</th>
+                <th>Cost Basis</th>
+                <th>YoC</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="holdingsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Log Dividend Payout</h2>
+            <p class="card-subtitle">Record cash, interim, final, or special dividends with withholding tax</p>
+          </div>
+        </div>
+        <form id="dividendForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="divSymbol">Symbol</label>
+            <select id="divSymbol" class="select" required></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divExDate">Ex-Dividend Date</label>
+            <input type="date" id="divExDate" class="input" value="2026-06-15" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divPayDate">Payment Date</label>
+            <input type="date" id="divPayDate" class="input" value="2026-07-02" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divType">Dividend Type</label>
+            <select id="divType" class="select">
+              <option value="Final">Final</option>
+              <option value="Interim">Interim</option>
+              <option value="Cash">Cash</option>
+              <option value="Special">Special</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divDps">DPS (LKR)</label>
+            <input type="number" id="divDps" class="input" min="0.01" step="0.01" value="5.00" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divShares">Shares</label>
+            <input type="number" id="divShares" class="input" min="1" step="1" value="1000" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divWht">WHT Rate (%)</label>
+            <input type="number" id="divWht" class="input" min="0" max="100" step="0.5" value="15" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="divNotes">Notes</label>
+            <input type="text" id="divNotes" class="input" placeholder="e.g. FY25 Final" />
+          </div>
+          <div class="form-group" style="justify-content:center;">
+            <label style="display:flex;align-items:center;gap:6px;font-size:0.8rem;cursor:pointer;">
+              <input type="checkbox" id="divReinvested" checked /> Reinvested (DRIP)
+            </label>
+          </div>
+          <div class="form-group" style="justify-content:flex-end;">
+            <button type="submit" class="btn btn-success">+ Add Dividend</button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Ex-Date</th>
+                <th>Symbol</th>
+                <th>Type</th>
+                <th>DPS</th>
+                <th>Shares</th>
+                <th>Gross</th>
+                <th>Net (After WHT)</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="dividendsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CSE DIRECTORY (302 COMPANIES) -->
+    <section id="tab-directory" class="tab-panel">
+      <div class="card" style="margin-bottom:20px;">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Add or Update CSE Company in Directory</h2>
+            <p class="card-subtitle">Add new voting (.N0000) or non-voting (.X0000) counters anytime</p>
+          </div>
+        </div>
+        <form id="addCompanyForm" class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="newCompSymbol">Ticker Symbol</label>
+            <input type="text" id="newCompSymbol" class="input" placeholder="e.g. XYZ.N0000" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newCompName">Company Name</label>
+            <input type="text" id="newCompName" class="input" placeholder="e.g. SAMPLE HOLDINGS PLC" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newCompType">Share Class</label>
+            <select id="newCompType" class="select">
+              <option value="Voting">Voting (.N0000)</option>
+              <option value="Non-Voting">Non-Voting (.X0000)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newCompSector">GICS Sector</label>
+            <select id="newCompSector" class="select">
+              <option value="Banks">Banks</option>
+              <option value="Financial Services">Financial Services</option>
+              <option value="Insurance">Insurance</option>
+              <option value="Food, Beverage & Tobacco">Food, Beverage &amp; Tobacco</option>
+              <option value="Capital Goods">Capital Goods</option>
+              <option value="Materials">Materials</option>
+              <option value="Utilities">Utilities</option>
+              <option value="Consumer Services">Consumer Services</option>
+              <option value="Real Estate">Real Estate</option>
+              <option value="Telecommunication Services">Telecommunication Services</option>
+              <option value="Health Care Equipment & Services">Health Care Equipment &amp; Services</option>
+              <option value="Retailing">Retailing</option>
+              <option value="Diversified">Diversified</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newCompIndustry">Industry</label>
+            <input type="text" id="newCompIndustry" class="input" placeholder="e.g. Banks" />
+          </div>
+          <div class="form-group" style="justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary">+ Save to Directory</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Colombo Stock Exchange Listed Companies</h2>
+            <p id="directoryCountLabel" class="card-subtitle">Loading CSE companies...</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <input type="text" id="dirSearchInput" class="input" style="width:220px;" placeholder="Search symbol or company..." />
+            <select id="dirShareFilter" class="select" style="width:170px;">
+              <option value="ALL">All Share Classes</option>
+              <option value="Voting">Voting (.N0000)</option>
+              <option value="Non-Voting">Non-Voting (.X0000)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th>
+                <th>Company Name</th>
+                <th>Share Type</th>
+                <th>Sector</th>
+                <th>Portfolio Action</th>
+              </tr>
+            </thead>
+            <tbody id="directoryTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="chartTooltip" class="chart-tooltip"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="./js/storage.js"></script>
+  <script src="./js/analytics.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
